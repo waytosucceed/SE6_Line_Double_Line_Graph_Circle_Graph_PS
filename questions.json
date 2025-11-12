@@ -1,0 +1,246 @@
+{
+  "heading": "Line & Double Line Graph, Circle Graph",
+  "topics": [
+    {
+        "heading": "Line & Double Line Graph, Circle Graph",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A cricket player’s scores in the last 10 matches are very close to each other. Which average will represent his performance the best?"],
+    "options": [
+      { "text": " Mean" },
+      { "text": " Median" },
+      { "text": " Mode" },
+      { "text": " Range" }
+    ],
+    "answer": 0
+
+  },
+  {
+    "questionNo": 2,
+    "question": ["The line graph shows the rainfall (in millimeters) recorded in a city for 5 days. What is the mean rainfall recorded over the 5 days?"],
+    "options": [
+      { "text": " 18 mm" },
+      { "text": " 15.2 mm" },
+      { "text": " 16.2 mm" },
+      { "text": " 16 mm" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/25.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["The line graph shows the pollution level (in AQI) in a city over 5 months. What is the median pollution level recorded over the 5 months?"],
+    "options": [
+      { "text": " 125" },
+      { "text": " 250" },
+      { "text": " 150" },
+      { "text": " 175" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/26.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["A company tracks the number of defective products produced each day over 40 days and summarizes the data in a bar graph (not shown). The incomplete frequency table is given below: From the bar graph, the manager also observed that: The most common defect range was 10-14 defective products per day, occurring 10 times. Find the highest possible value for the range 15-19."],
+    "options": [
+      { "text": " 9" },
+      { "text": " 8" },
+      { "text": " 10" },
+      { "text": " 12" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/27.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["A school cafeteria conducted a survey on students’ preferred lunch options. The circle graph showed the following results: If 400 students were surveyed, how many more students preferred Pizza than those who preferred Salads?"],
+    "options": [
+      { "text": " 40" },
+      { "text": " 50" },
+      { "text": " 80" },
+      { "text": " 100" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/28.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["A warehouse manager recorded the number of faulty products found in different shipments over a month. The recorded data is as follows:<br> Faulty Products Per Shipment: 3, 5, 6, 6, 10, 11, 13, 14, 17, 17, 19, 21, 23, 24, 25, 26, 28, 29, 30, 30, 32, 34, 34, 35, 37, 38. The following frequency table summarizes some of the data, but one value is missing. What is the missing number of shipments in the 1-6 faulty product category?"],
+    "options": [
+      { "text": " 2" },
+      { "text": " 3" },
+      { "text": " 4" },
+      { "text": " 5" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/29.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["At Riverside University, conference attendance for students and professors was tracked over several years. By how much did the student attendance increase from 2011 to 2014, compared to the professor attendance?"],
+    "options": [
+      { "text": " The student attendance increased by twice as much as the professor's attendance." },
+      { "text": " The student attendance increased by three times as much as the professor's attendance." },
+      { "text": " The student attendance increased by four times as much as the professor's attendance." },
+      { "text": " The student attendance and professor attendance increased by the same amount." }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/30.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["The difference between student and professor attendance varies each year. In which year was the gap between student and professor attendance the smallest?"],
+    "options": [
+      { "text": " 2011" },
+      { "text": " 2013" },
+      { "text": " 2015" },
+      { "text": " 2016" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/31.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["A shopping mall recorded the number of visitors per day over a week. The line graph showed:<br> Which day had the lowest number of visitors?"],
+    "options": [
+      { "text": " Monday" },
+      { "text": " Tuesday" },
+      { "text": " Wednesday" },
+      { "text": " Thursday" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/32.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["The principal of a school monitored the number of students attending morning assemblies over five days. The line graph showed:<br> Which day had the highest attendance?"],
+    "options": [
+      { "text": " Monday" },
+      { "text": " Wednesday" },
+      { "text": " Thursday" },
+      { "text": " Friday" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/33.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["A bakery keeps track of the number of defective cupcakes found in different batches over a month. The recorded data is as follows:<br> Defective Cupcakes Per Batch: 5, 7, 8, 8, 12, 14, 15, 15, 18, 18, 19, 20, 22, 24, 25, 27, 27, 29, 30, 30, 32, 35, 35, 37, 39, 39. The following frequency table summarizes some of the data, but one value is missing. What is the missing number of batches in the 5-9 defective cupcake category?"],
+    "options": [
+      { "text": " 2" },
+      { "text": " 3" },
+      { "text": " 4" },
+      { "text": " 5" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/34.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["The ages of 9 students in a class are: 13, 14, 15, 7, 8, 11, 12, 9, 10.<br> What is the first quartile (Q1)?"],
+    "options": [
+      { "text": " 7" },
+      { "text": " 7.5" },
+      { "text": " 8" },
+      { "text": " 8.5" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["The scores of 7 players in a mini-golf game are: 12, 5, 6, 14, 8, 9, 10.<br> What is the second quartile (Q2)?"],
+    "options": [
+      { "text": " 9" },
+      { "text": " 8" },
+      { "text": " 4" },
+      { "text": " 5" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["The heights (in cm) of 8 sunflowers in a garden are: 125, 130, 100, 120, 140, 150, 110, 115.<br> What is the third quartile (Q3)?"],
+    "options": [
+      { "text": " 125" },
+      { "text": " 135" },
+      { "text": " 145" },
+      { "text": " 155" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["The box plots show the daily morning temperatures for the months of December, January and February in New Delhi, India. Which month(s) could be described as having at least 25% of its temperatures over 30º?"],
+    "options": [
+      { "text": " Jan" },
+      { "text": " Feb" },
+      { "text": " Mar" },
+      { "text": " All three" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/35.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["Here are box plots that summarize the heights of 20 professional female male athletes in basketball, football, hockey, and tennis. Which sport shows the least variability in players' heights?"],
+    "options": [
+      { "text": " Hockey" },
+      { "text": " Football" },
+      { "text": " Tennis" },
+      { "text": " Basketball" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/36.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["A teacher conducted a survey to find out which sports were most popular among students in her class. She wants to show how many students prefer each sport. Which type of graph should she use?"],
+    "options": [
+      { "text": " Line Graph" },
+      { "text": " Bar Graph" },
+      { "text": " Pie Chart" },
+      { "text": " Double Line Graph" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["A librarian wants to show how many boys and girls prefer different genres of books (e.g., mystery, fantasy, science fiction, etc.). What type of graph should she use?"],
+    "options": [
+      { "text": " Pie Chart" },
+      { "text": " Bar Graph" },
+      { "text": " Double Bar Graph" },
+      { "text": " Line Graph" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": ["Two schools, Lincoln High and Roosevelt Academy, raised money each year for five years. The principal wants to compare their yearly fundraising totals. What type of graph would best display this data?"],
+    "options": [
+      { "text": " Pie Chart" },
+      { "text": " Line Graph" },
+      { "text": " Double Bar Graph" },
+      { "text": " Pictograph" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["Maria tracks the number of steps she walks each day for 30 days. She wants to display her daily step count to see if there’s a pattern. Which graph should she use?"],
+    "options": [
+      { "text": " Bar Graph" },
+      { "text": " Pie Chart" },
+      { "text": " Line Graph" },
+      { "text": " Double Bar Graph" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+      }
+  ]
+}
